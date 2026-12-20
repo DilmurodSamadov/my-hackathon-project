@@ -1,0 +1,101 @@
+﻿inventory_no,name,category,type,serial_no,building,department,room,responsible,condition,purchase_date,cost_uzs,residual_uzs,funding,assigned_on
+INV-001,Noutbuk Lenovo ThinkPad E14 Gen 5,Kompyuter,Noutbuk,SN-PC-1001,Asosiy bino,Buxgalteriya,101-xona,Alimov Sardor,Ishlaydi,2021-01-04,9800000,7400000,STATE_BUDGET,2021-01-04
+INV-002,Noutbuk HP ProBook 450 G10,Kompyuter,Noutbuk,SN-PC-1002,Asosiy bino,Ma’muriyat,204-xona,Karimova Dilnoza,Ishlaydi,2022-02-07,10990000,8200000,OFF_BUDGET,2022-02-07
+INV-003,Stol kompyuteri Dell OptiPlex 7010,Kompyuter,Stol kompyuteri,SN-PC-1003,Asosiy bino,Axborot texnologiyalari,305-xona,Rahimov Bekzod,Ishlaydi,2023-03-10,8500000,5600000,GRANT,2023-03-10
+INV-004,Monoblok ASUS ExpertCenter E5,Kompyuter,Monoblok,SN-PC-1004,Asosiy bino,Axborot texnologiyalari,306-xona,Yusupova Madina,Ishlaydi,2024-04-13,9200000,6900000,SPONSORSHIP,2024-04-13
+INV-005,Monitor LG 24MP400-B,Kompyuter,Monitor,SN-PC-1005,O‘quv korpusi B,Kutubxona,102-xona,Toshmatov Javohir,Ishlaydi,2025-05-16,1850000,1200000,OTHER,2025-05-16
+INV-006,Noutbuk Lenovo ThinkPad E14 Gen 5,Kompyuter,Noutbuk,SN-PC-1006,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Qodirova Nilufar,Ishlaydi,2021-06-19,9800000,7400000,STATE_BUDGET,2021-06-19
+INV-007,Noutbuk HP ProBook 450 G10,Kompyuter,Noutbuk,SN-PC-1007,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Sobirov Otabek,Ishlaydi,2022-07-22,10990000,8200000,OFF_BUDGET,2022-07-22
+INV-008,Stol kompyuteri Dell OptiPlex 7010,Kompyuter,Stol kompyuteri,SN-PC-1008,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Ismoilova Zarina,Ishlaydi,2023-08-25,8500000,5600000,GRANT,2023-08-25
+INV-009,Monoblok ASUS ExpertCenter E5,Kompyuter,Monoblok,SN-PC-1009,Ilmiy laboratoriya,Moliya va reja,201-xona,Xasanov Rustam,Ishlaydi,2024-09-01,9200000,6900000,SPONSORSHIP,2024-09-01
+INV-010,Monitor LG 24MP400-B,Kompyuter,Monitor,SN-PC-1010,Ilmiy laboratoriya,Umumiy bo‘lim,212-xona,Mirzayev Ulug‘bek,Ishlaydi,2025-10-04,1850000,1200000,OTHER,2025-10-04
+INV-011,Noutbuk Lenovo ThinkPad E14 Gen 5,Kompyuter,Noutbuk,SN-PC-1011,Asosiy bino,Buxgalteriya,101-xona,Nazarova Kamola,Ishlaydi,2021-11-07,9800000,7400000,STATE_BUDGET,2021-11-07
+INV-012,Noutbuk HP ProBook 450 G10,Kompyuter,Noutbuk,SN-PC-1012,Asosiy bino,Ma’muriyat,204-xona,Ergashev Aziz,Ishlaydi,2022-12-10,10990000,8200000,OFF_BUDGET,2022-12-10
+INV-013,Stol kompyuteri Dell OptiPlex 7010,Kompyuter,Stol kompyuteri,SN-PC-1013,Asosiy bino,Axborot texnologiyalari,305-xona,Alimov Sardor,Yangi,2023-01-13,8500000,5600000,GRANT,2023-01-13
+INV-014,Monoblok ASUS ExpertCenter E5,Kompyuter,Monoblok,SN-PC-1014,Asosiy bino,Axborot texnologiyalari,306-xona,Karimova Dilnoza,Yangi,2024-02-16,9200000,6900000,SPONSORSHIP,2024-02-16
+INV-015,Monitor LG 24MP400-B,Kompyuter,Monitor,SN-PC-1015,O‘quv korpusi B,Kutubxona,102-xona,Rahimov Bekzod,Yangi,2025-03-19,1850000,1200000,OTHER,2025-03-19
+INV-016,Noutbuk Lenovo ThinkPad E14 Gen 5,Kompyuter,Noutbuk,SN-PC-1016,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Yusupova Madina,Ta’mirtalab,2021-04-22,9800000,7400000,STATE_BUDGET,2021-04-22
+INV-017,Noutbuk HP ProBook 450 G10,Kompyuter,Noutbuk,SN-PC-1017,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Toshmatov Javohir,Ta’mirtalab,2022-05-25,10990000,8200000,OFF_BUDGET,2022-05-25
+INV-018,Stol kompyuteri Dell OptiPlex 7010,Kompyuter,Stol kompyuteri,SN-PC-1018,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Qodirova Nilufar,Ta’mirda,2023-06-01,8500000,5600000,GRANT,2023-06-01
+INV-019,Monoblok ASUS ExpertCenter E5,Kompyuter,Monoblok,SN-PC-1019,Ilmiy laboratoriya,Moliya va reja,201-xona,Sobirov Otabek,Yaroqsiz,2024-07-04,9200000,6900000,SPONSORSHIP,2024-07-04
+INV-020,Monitor LG 24MP400-B,Kompyuter,Monitor,SN-PC-1020,Ilmiy laboratoriya,Umumiy bo‘lim,212-xona,Ismoilova Zarina,Ishlaydi,2025-08-07,1850000,1200000,OTHER,2025-08-07
+INV-021,Noutbuk Lenovo ThinkPad E14 Gen 5,Kompyuter,Noutbuk,SN-PC-1021,Asosiy bino,Buxgalteriya,101-xona,Xasanov Rustam,Ishlaydi,2021-09-10,9800000,7400000,STATE_BUDGET,2021-09-10
+INV-022,Noutbuk HP ProBook 450 G10,Kompyuter,Noutbuk,SN-PC-1022,Asosiy bino,Ma’muriyat,204-xona,Mirzayev Ulug‘bek,Ishlaydi,2022-10-13,10990000,8200000,OFF_BUDGET,2022-10-13
+INV-023,Stol kompyuteri Dell OptiPlex 7010,Kompyuter,Stol kompyuteri,SN-PC-1023,Asosiy bino,Axborot texnologiyalari,305-xona,Nazarova Kamola,Ishlaydi,2023-11-16,8500000,5600000,GRANT,2023-11-16
+INV-024,Monoblok ASUS ExpertCenter E5,Kompyuter,Monoblok,SN-PC-1024,Asosiy bino,Axborot texnologiyalari,306-xona,Ergashev Aziz,Ishlaydi,2024-12-19,9200000,6900000,SPONSORSHIP,2024-12-19
+INV-025,Monitor LG 24MP400-B,Kompyuter,Monitor,SN-PC-1025,O‘quv korpusi B,Kutubxona,102-xona,Alimov Sardor,Ishlaydi,2025-01-22,1850000,1200000,OTHER,2025-01-22
+INV-026,Noutbuk Lenovo ThinkPad E14 Gen 5,Kompyuter,Noutbuk,SN-PC-1026,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Karimova Dilnoza,Ishlaydi,2021-02-25,9800000,7400000,STATE_BUDGET,2021-02-25
+INV-027,Noutbuk HP ProBook 450 G10,Kompyuter,Noutbuk,SN-PC-1027,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Rahimov Bekzod,Ishlaydi,2022-03-01,10990000,8200000,OFF_BUDGET,2022-03-01
+INV-028,Stol kompyuteri Dell OptiPlex 7010,Kompyuter,Stol kompyuteri,SN-PC-1028,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Yusupova Madina,Ishlaydi,2023-04-04,8500000,5600000,GRANT,2023-04-04
+INV-029,Monoblok ASUS ExpertCenter E5,Kompyuter,Monoblok,SN-PC-1029,Ilmiy laboratoriya,Moliya va reja,201-xona,Toshmatov Javohir,Ishlaydi,2024-05-07,9200000,6900000,SPONSORSHIP,2024-05-07
+INV-030,Monitor LG 24MP400-B,Kompyuter,Monitor,SN-PC-1030,Ilmiy laboratoriya,Umumiy bo‘lim,212-xona,Qodirova Nilufar,Ishlaydi,2025-06-10,1850000,1200000,OTHER,2025-06-10
+INV-031,Noutbuk Lenovo ThinkPad E14 Gen 5,Kompyuter,Noutbuk,SN-PC-1031,Asosiy bino,Buxgalteriya,101-xona,Sobirov Otabek,Ishlaydi,2021-07-13,9800000,7400000,STATE_BUDGET,2021-07-13
+INV-032,Noutbuk HP ProBook 450 G10,Kompyuter,Noutbuk,SN-PC-1032,Asosiy bino,Ma’muriyat,204-xona,Ismoilova Zarina,Yangi,2022-08-16,10990000,8200000,OFF_BUDGET,2022-08-16
+INV-033,Stol kompyuteri Dell OptiPlex 7010,Kompyuter,Stol kompyuteri,SN-PC-1033,Asosiy bino,Axborot texnologiyalari,305-xona,Xasanov Rustam,Yangi,2023-09-19,8500000,5600000,GRANT,2023-09-19
+INV-034,Monoblok ASUS ExpertCenter E5,Kompyuter,Monoblok,SN-PC-1034,Asosiy bino,Axborot texnologiyalari,306-xona,Mirzayev Ulug‘bek,Yangi,2024-10-22,9200000,6900000,SPONSORSHIP,2024-10-22
+INV-035,Monitor LG 24MP400-B,Kompyuter,Monitor,SN-PC-1035,O‘quv korpusi B,Kutubxona,102-xona,Nazarova Kamola,Ta’mirtalab,2025-11-25,1850000,1200000,OTHER,2025-11-25
+INV-036,Noutbuk Lenovo ThinkPad E14 Gen 5,Kompyuter,Noutbuk,SN-PC-1036,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Ergashev Aziz,Ta’mirtalab,2021-12-01,9800000,7400000,STATE_BUDGET,2021-12-01
+INV-037,Noutbuk HP ProBook 450 G10,Kompyuter,Noutbuk,SN-PC-1037,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Alimov Sardor,Ta’mirda,2022-01-04,10990000,8200000,OFF_BUDGET,2022-01-04
+INV-038,Stol kompyuteri Dell OptiPlex 7010,Kompyuter,Stol kompyuteri,SN-PC-1038,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Karimova Dilnoza,Yaroqsiz,2023-02-07,8500000,5600000,GRANT,2023-02-07
+INV-039,Monoblok ASUS ExpertCenter E5,Kompyuter,Monoblok,SN-PC-1039,Ilmiy laboratoriya,Moliya va reja,201-xona,Rahimov Bekzod,Ishlaydi,2024-03-10,9200000,6900000,SPONSORSHIP,2024-03-10
+INV-040,Lazer printer HP LaserJet Pro M404dn,Printer,Lazer printer,SN-PR-2001,Ilmiy laboratoriya,Umumiy bo‘lim,212-xona,Yusupova Madina,Ishlaydi,2025-04-13,4200000,2900000,OTHER,2025-04-13
+INV-041,Ko‘p funksiyali qurilma Canon i-SENSYS MF264dw,Printer,Ko‘p funksiyali qurilma,SN-PR-2002,Asosiy bino,Buxgalteriya,101-xona,Toshmatov Javohir,Ishlaydi,2021-05-16,5100000,3600000,STATE_BUDGET,2021-05-16
+INV-042,Lazer printer Brother HL-L2350DW,Printer,Lazer printer,SN-PR-2003,Asosiy bino,Ma’muriyat,204-xona,Qodirova Nilufar,Ishlaydi,2022-06-19,3400000,2200000,OFF_BUDGET,2022-06-19
+INV-043,Lazer printer HP LaserJet Pro M404dn,Printer,Lazer printer,SN-PR-2004,Asosiy bino,Axborot texnologiyalari,305-xona,Sobirov Otabek,Ishlaydi,2023-07-22,4200000,2900000,GRANT,2023-07-22
+INV-044,Ko‘p funksiyali qurilma Canon i-SENSYS MF264dw,Printer,Ko‘p funksiyali qurilma,SN-PR-2005,Asosiy bino,Axborot texnologiyalari,306-xona,Ismoilova Zarina,Ishlaydi,2024-08-25,5100000,3600000,SPONSORSHIP,2024-08-25
+INV-045,Lazer printer Brother HL-L2350DW,Printer,Lazer printer,SN-PR-2006,O‘quv korpusi B,Kutubxona,102-xona,Xasanov Rustam,Ishlaydi,2025-09-01,3400000,2200000,OTHER,2025-09-01
+INV-046,Lazer printer HP LaserJet Pro M404dn,Printer,Lazer printer,SN-PR-2007,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Mirzayev Ulug‘bek,Ishlaydi,2021-10-04,4200000,2900000,STATE_BUDGET,2021-10-04
+INV-047,Ko‘p funksiyali qurilma Canon i-SENSYS MF264dw,Printer,Ko‘p funksiyali qurilma,SN-PR-2008,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Nazarova Kamola,Ishlaydi,2022-11-07,5100000,3600000,OFF_BUDGET,2022-11-07
+INV-048,Lazer printer Brother HL-L2350DW,Printer,Lazer printer,SN-PR-2009,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Ergashev Aziz,Ishlaydi,2023-12-10,3400000,2200000,GRANT,2023-12-10
+INV-049,Lazer printer HP LaserJet Pro M404dn,Printer,Lazer printer,SN-PR-2010,Ilmiy laboratoriya,Moliya va reja,201-xona,Alimov Sardor,Ishlaydi,2024-01-13,4200000,2900000,SPONSORSHIP,2024-01-13
+INV-050,Ko‘p funksiyali qurilma Canon i-SENSYS MF264dw,Printer,Ko‘p funksiyali qurilma,SN-PR-2011,Ilmiy laboratoriya,Umumiy bo‘lim,212-xona,Karimova Dilnoza,Ishlaydi,2025-02-16,5100000,,OTHER,2025-02-16
+INV-051,Lazer printer Brother HL-L2350DW,Printer,Lazer printer,SN-PR-2012,Asosiy bino,Buxgalteriya,101-xona,Rahimov Bekzod,Yangi,2021-03-19,3400000,2200000,STATE_BUDGET,2021-03-19
+INV-052,Lazer printer HP LaserJet Pro M404dn,Printer,Lazer printer,SN-PR-2013,Asosiy bino,Ma’muriyat,204-xona,Yusupova Madina,Yangi,2022-04-22,4200000,2900000,OFF_BUDGET,2022-04-22
+INV-053,Ko‘p funksiyali qurilma Canon i-SENSYS MF264dw,Printer,Ko‘p funksiyali qurilma,SN-PR-2014,Asosiy bino,Axborot texnologiyalari,305-xona,Toshmatov Javohir,Yangi,2023-05-25,5100000,3600000,GRANT,2023-05-25
+INV-054,Ofis stoli (OFS-140),Mebel,Ofis stoli,,Asosiy bino,Axborot texnologiyalari,306-xona,Qodirova Nilufar,Ta’mirtalab,2024-06-01,1650000,1150000,SPONSORSHIP,2024-06-01
+INV-055,Ofis kreslosi (KRS-ERG),Mebel,Ofis kreslosi,,O‘quv korpusi B,Kutubxona,102-xona,Sobirov Otabek,Ta’mirtalab,2025-07-04,1100000,750000,OTHER,2025-07-04
+INV-056,Hujjatlar shkafi (SHK-180),Mebel,Hujjatlar shkafi,,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Ismoilova Zarina,Ta’mirda,2021-08-07,2400000,1700000,STATE_BUDGET,2021-08-07
+INV-057,O‘quv partasi (PRT-2X),Mebel,O‘quv partasi,,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Xasanov Rustam,Yaroqsiz,2022-09-10,950000,650000,OFF_BUDGET,2022-09-10
+INV-058,Ofis stoli (OFS-140),Mebel,Ofis stoli,,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Mirzayev Ulug‘bek,Ishlaydi,2023-10-13,1650000,1150000,GRANT,2023-10-13
+INV-059,Ofis kreslosi (KRS-ERG),Mebel,Ofis kreslosi,,Ilmiy laboratoriya,Moliya va reja,201-xona,Nazarova Kamola,Ishlaydi,2024-11-16,1100000,750000,SPONSORSHIP,2024-11-16
+INV-060,Hujjatlar shkafi (SHK-180),Mebel,Hujjatlar shkafi,,Ilmiy laboratoriya,Umumiy bo‘lim,212-xona,Ergashev Aziz,Ishlaydi,2025-12-19,2400000,1700000,OTHER,2025-12-19
+INV-061,O‘quv partasi (PRT-2X),Mebel,O‘quv partasi,,Asosiy bino,Buxgalteriya,101-xona,Alimov Sardor,Ishlaydi,2021-01-22,950000,650000,STATE_BUDGET,2021-01-22
+INV-062,Ofis stoli (OFS-140),Mebel,Ofis stoli,,Asosiy bino,Ma’muriyat,204-xona,Karimova Dilnoza,Ishlaydi,2022-02-25,1650000,1150000,OFF_BUDGET,2022-02-25
+INV-063,Ofis kreslosi (KRS-ERG),Mebel,Ofis kreslosi,,Asosiy bino,Axborot texnologiyalari,305-xona,Rahimov Bekzod,Ishlaydi,2023-03-01,1100000,750000,GRANT,2023-03-01
+INV-064,Hujjatlar shkafi (SHK-180),Mebel,Hujjatlar shkafi,,Asosiy bino,Axborot texnologiyalari,306-xona,Yusupova Madina,Ishlaydi,2024-04-04,2400000,1700000,SPONSORSHIP,2024-04-04
+INV-065,O‘quv partasi (PRT-2X),Mebel,O‘quv partasi,,O‘quv korpusi B,Kutubxona,102-xona,Toshmatov Javohir,Ishlaydi,2025-05-07,950000,650000,OTHER,2025-05-07
+INV-066,Ofis stoli (OFS-140),Mebel,Ofis stoli,,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Qodirova Nilufar,Ishlaydi,2021-06-10,1650000,1150000,STATE_BUDGET,2021-06-10
+INV-067,Ofis kreslosi (KRS-ERG),Mebel,Ofis kreslosi,,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Sobirov Otabek,Ishlaydi,2022-07-13,1100000,750000,OFF_BUDGET,2022-07-13
+INV-068,Hujjatlar shkafi (SHK-180),Mebel,Hujjatlar shkafi,,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Ismoilova Zarina,Ishlaydi,2023-08-16,2400000,1700000,GRANT,2023-08-16
+INV-069,O‘quv partasi (PRT-2X),Mebel,O‘quv partasi,,Ilmiy laboratoriya,Moliya va reja,201-xona,Xasanov Rustam,Ishlaydi,2024-09-19,950000,650000,SPONSORSHIP,2024-09-19
+INV-070,Ofis stoli (OFS-140),Mebel,Ofis stoli,,Ilmiy laboratoriya,Umumiy bo‘lim,212-xona,Mirzayev Ulug‘bek,Yangi,2025-10-22,1650000,1150000,OTHER,2025-10-22
+INV-071,Ofis kreslosi (KRS-ERG),Mebel,Ofis kreslosi,,Asosiy bino,Buxgalteriya,101-xona,Nazarova Kamola,Yangi,2021-11-25,1100000,750000,STATE_BUDGET,2021-11-25
+INV-072,Hujjatlar shkafi (SHK-180),Mebel,Hujjatlar shkafi,,Asosiy bino,Ma’muriyat,204-xona,Ergashev Aziz,Yangi,2022-12-01,2400000,1700000,OFF_BUDGET,2022-12-01
+INV-073,O‘quv partasi (PRT-2X),Mebel,O‘quv partasi,,Asosiy bino,Axborot texnologiyalari,305-xona,Alimov Sardor,Ta’mirtalab,2023-01-04,950000,650000,GRANT,2023-01-04
+INV-074,Ofis stoli (OFS-140),Mebel,Ofis stoli,,Asosiy bino,Axborot texnologiyalari,306-xona,Karimova Dilnoza,Ta’mirtalab,2024-02-07,1650000,1150000,SPONSORSHIP,2024-02-07
+INV-075,Ofis kreslosi (KRS-ERG),Mebel,Ofis kreslosi,,O‘quv korpusi B,Kutubxona,102-xona,Rahimov Bekzod,Ta’mirda,2025-03-10,1100000,,OTHER,2025-03-10
+INV-076,Hujjatlar shkafi (SHK-180),Mebel,Hujjatlar shkafi,,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Yusupova Madina,Yaroqsiz,2021-04-13,2400000,1700000,STATE_BUDGET,2021-04-13
+INV-077,O‘quv partasi (PRT-2X),Mebel,O‘quv partasi,,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Toshmatov Javohir,Ishlaydi,2022-05-16,950000,650000,OFF_BUDGET,2022-05-16
+INV-078,Ofis stoli (OFS-140),Mebel,Ofis stoli,,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Qodirova Nilufar,Ishlaydi,2023-06-19,1650000,1150000,GRANT,2023-06-19
+INV-079,Kommutator Cisco CBS250-24T,Tarmoq,Kommutator,SN-NW-3001,Ilmiy laboratoriya,Moliya va reja,201-xona,Sobirov Otabek,Ishlaydi,2024-07-22,6800000,4900000,SPONSORSHIP,2024-07-22
+INV-080,Wi-Fi kirish nuqtasi Ubiquiti UniFi U6 Pro,Tarmoq,Wi-Fi kirish nuqtasi,SN-NW-3002,Ilmiy laboratoriya,Umumiy bo‘lim,212-xona,Ismoilova Zarina,Ishlaydi,2025-08-25,2600000,1950000,OTHER,2025-08-25
+INV-081,Marshrutizator MikroTik RB4011iGS+,Tarmoq,Marshrutizator,SN-NW-3003,Asosiy bino,Buxgalteriya,101-xona,Xasanov Rustam,Ishlaydi,2021-09-01,3900000,2900000,STATE_BUDGET,2021-09-01
+INV-082,Kommutator Cisco CBS250-24T,Tarmoq,Kommutator,SN-NW-3004,Asosiy bino,Ma’muriyat,204-xona,Mirzayev Ulug‘bek,Ishlaydi,2022-10-04,6800000,4900000,OFF_BUDGET,2022-10-04
+INV-083,Wi-Fi kirish nuqtasi Ubiquiti UniFi U6 Pro,Tarmoq,Wi-Fi kirish nuqtasi,SN-NW-3005,Asosiy bino,Axborot texnologiyalari,305-xona,Nazarova Kamola,Ishlaydi,2023-11-07,2600000,1950000,GRANT,2023-11-07
+INV-084,Marshrutizator MikroTik RB4011iGS+,Tarmoq,Marshrutizator,SN-NW-3006,Asosiy bino,Axborot texnologiyalari,306-xona,Ergashev Aziz,Ishlaydi,2024-12-10,3900000,2900000,SPONSORSHIP,2024-12-10
+INV-085,Kommutator Cisco CBS250-24T,Tarmoq,Kommutator,SN-NW-3007,O‘quv korpusi B,Kutubxona,102-xona,Alimov Sardor,Ishlaydi,2025-01-13,6800000,4900000,OTHER,2025-01-13
+INV-086,Wi-Fi kirish nuqtasi Ubiquiti UniFi U6 Pro,Tarmoq,Wi-Fi kirish nuqtasi,SN-NW-3008,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Karimova Dilnoza,Ishlaydi,2021-02-16,2600000,1950000,STATE_BUDGET,2021-02-16
+INV-087,Marshrutizator MikroTik RB4011iGS+,Tarmoq,Marshrutizator,SN-NW-3009,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Rahimov Bekzod,Ishlaydi,2022-03-19,3900000,2900000,OFF_BUDGET,2022-03-19
+INV-088,Proyektor Epson EB-X49,Boshqa,Proyektor,SN-OT-4001,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Yusupova Madina,Ishlaydi,2023-04-22,7200000,5100000,GRANT,2023-04-22
+INV-089,Uzluksiz quvvat manbai (UPS) APC Back-UPS 1200VA,Boshqa,Uzluksiz quvvat manbai (UPS),SN-OT-4002,Ilmiy laboratoriya,Moliya va reja,201-xona,Toshmatov Javohir,Yangi,2024-05-25,2200000,1450000,SPONSORSHIP,2024-05-25
+INV-090,Konditsioner Artel ART-12HD,Boshqa,Konditsioner,SN-OT-4003,Ilmiy laboratoriya,Umumiy bo‘lim,212-xona,Qodirova Nilufar,Yangi,2025-06-01,5400000,3900000,OTHER,2025-06-01
+INV-091,Proyektor Epson EB-X49,Boshqa,Proyektor,SN-OT-4004,Asosiy bino,Buxgalteriya,101-xona,Sobirov Otabek,Yangi,2021-07-04,7200000,5100000,STATE_BUDGET,2021-07-04
+INV-092,Uzluksiz quvvat manbai (UPS) APC Back-UPS 1200VA,Boshqa,Uzluksiz quvvat manbai (UPS),SN-OT-4005,Asosiy bino,Ma’muriyat,204-xona,Ismoilova Zarina,Ta’mirtalab,2022-08-07,2200000,1450000,OFF_BUDGET,2022-08-07
+INV-093,Konditsioner Artel ART-12HD,Boshqa,Konditsioner,SN-OT-4006,Asosiy bino,Axborot texnologiyalari,305-xona,Xasanov Rustam,Ta’mirtalab,2023-09-10,5400000,3900000,GRANT,2023-09-10
+INV-094,Proyektor Epson EB-X49,Boshqa,Proyektor,SN-OT-4007,Asosiy bino,Axborot texnologiyalari,306-xona,Mirzayev Ulug‘bek,Ta’mirda,2024-10-13,7200000,5100000,SPONSORSHIP,2024-10-13
+INV-095,Uzluksiz quvvat manbai (UPS) APC Back-UPS 1200VA,Boshqa,Uzluksiz quvvat manbai (UPS),SN-OT-4008,O‘quv korpusi B,Kutubxona,102-xona,Nazarova Kamola,Yaroqsiz,2025-11-16,2200000,1450000,OTHER,2025-11-16
+INV-096,Konditsioner Artel ART-12HD,Boshqa,Konditsioner,SN-OT-4009,O‘quv korpusi B,Axborot texnologiyalari,208-xona,Ergashev Aziz,Ishlaydi,2021-12-19,5400000,3900000,STATE_BUDGET,2021-12-19
+INV-097,Proyektor Epson EB-X49,Boshqa,Proyektor,SN-OT-4010,O‘quv korpusi B,Umumiy bo‘lim,310-xona,Alimov Sardor,Ishlaydi,2022-01-22,7200000,5100000,OFF_BUDGET,2022-01-22
+INV-098,Noutbuk HP ProBook 450 G10,Kompyuter,Noutbuk,SN-HP-2026-098,Asosiy bino,Axborot texnologiyalari,305-xona,Rahimov Bekzod,Ishlaydi,2025-02-13,10990000,9400000,STATE_BUDGET,2025-02-13
+INV-099,MFP Canon i-SENSYS MF264dw,Printer,Ko‘p funksiyali qurilma,SN-CN-2025-099,Asosiy bino,Buxgalteriya,101-xona,Karimova Dilnoza,Ta’mirtalab,2024-06-18,5100000,3950000,OFF_BUDGET,2024-06-18
+INV-100,Kommutator Cisco CBS250-24T,Tarmoq,Kommutator,SN-CS-2025-100,Ilmiy laboratoriya,Axborot texnologiyalari,105-xona,Toshmatov Javohir,Ishlaydi,2024-11-04,6800000,5400000,GRANT,2024-11-04

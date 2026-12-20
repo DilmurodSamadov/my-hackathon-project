@@ -1,0 +1,21 @@
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+backend/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Local database & uploads
+backend/assetguard.db
+backend/assetguard.db-shm
+backend/assetguard.db-wal
+backend/uploads/*
